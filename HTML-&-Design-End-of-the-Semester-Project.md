@@ -1,0 +1,3 @@
+When I began building this website for my HTML and Design class that I took at Curry College in my first year for the end of the semester project. My peers and I were assigned to design a website with our skills we learned throughout the course. Which was being able to learn the basics then apply it to project. I learn also that you can learn by studying and just repetition and spending all semester learning new skills in HTML and CSS outside of the course. I plan to go back to this website because it is a family member of mines bakery business. I plan to update it and get it deployed one day out on the web with its own domain. I just need to practice more and just get better. I plan in the near future to maintain this code and update it.
+
+
